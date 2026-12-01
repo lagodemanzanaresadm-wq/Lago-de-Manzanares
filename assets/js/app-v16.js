@@ -1,5 +1,12 @@
 'use strict';
 
+var NOV_2026_PDFS = {
+  carta:'assets/docs/nov-2026/carta-gastos-administrativos-noviembre-2026.pdf',
+  liquidacion:'assets/docs/nov-2026/liquidacion-gastos-noviembre-2026.pdf',
+  estado:'assets/docs/nov-2026/estado-cuenta-propietarios-noviembre-2026.pdf',
+  zanara:'assets/docs/nov-2026/zanara-informe-noviembre-2026.pdf'
+};
+
 var OCT_2026_PDFS = {
   carta:'assets/docs/oct-2026/carta-gastos-administrativos-octubre-2026.pdf',
   liquidacion:'assets/docs/oct-2026/liquidacion-gastos-octubre-2026.pdf',
@@ -53,6 +60,27 @@ var PAGE_TITLES = {
 };
 
 var LIQUIDACIONES = [
+  {
+    id:'gm26nov',
+    title:'Carta de Gastos Adm. - Liquidación Noviembre 2026',
+    date:'Buenos Aires, 1 de diciembre de 2026',
+    due:'Venc. 15/12/2026',
+    amount:'$ 300.000',
+    status:'Cerrado',
+    bodyHtml:'<div class="letter-content">' +
+      '<div class="letter-kicker">Estimados propietarios:</div>' +
+      '<p>Por medio de la presente, nos dirigimos a ustedes a fin de acercarles la liquidación correspondiente a los gastos del mes de noviembre, con vencimiento el día 15 de diciembre de 2026.</p>' +
+      '<p>Les compartimos el enlace al Portal de Administración, donde podrán consultar liquidaciones históricas, comunicaciones enviadas, datos de pago y canales de contacto:</p>' +
+      '<p><a href="https://lagodemanzanaresadm-wq.github.io/Lago-de-Manzanares/" target="_blank" rel="noopener" style="color:var(--accent-2,#1e4070)">Portal Administración → https://lagodemanzanaresadm-wq.github.io/Lago-de-Manzanares/</a></p>' +
+      '<p>En los archivos adjuntos encontrarán la siguiente documentación:</p>' +
+      '<ul><li>Liquidación correspondiente al período noviembre 2026.</li><li>Estado de cuenta de propietarios.</li><li>Informe avances de obra Zanara.</li></ul>' +
+      '<div class="letter-highlight"><strong>Importe Noviembre 2026</strong>$ 300.000 — Pesos trescientos mil</div>' +
+      '<div class="letter-payment"><strong>Forma de pago:</strong> Transferencia bancaria — <strong>Banco Ciudad</strong><br>CBU: 0290052010000571246961 | Alias: TRONCO.CIFRA.COATI<br>Email: lagodemanzanares.adm@gmail.com<br>Una vez realizada la transferencia, solicitamos enviar el comprobante indicando el número de lote correspondiente, para permitir su correcta identificación e imputación.</div>' +
+      '<div class="letter-highlight"><strong>Importante</strong>Solicitamos a cada propietario que verifique el estado de las deudas de ARBA vinculadas a su lote y, de corresponder, las regularice a la brevedad. Con el objetivo de simplificar este control, en el Portal de Administración se encuentra disponible un archivo con el listado de las partidas de Zona Norte. Asimismo, les informamos que continúa vigente una moratoria que ofrece planes de pago para cancelar los saldos adeudados en condiciones más accesibles.<br><br>Cabe recordar que todo pago realizado después de la fecha de vencimiento devenga un interés por mora del 4% mensual, el cual se sigue sumando hasta que la deuda quede totalmente saldada.<br><br>Ante cualquier duda o consulta, no duden en comunicarse con nosotros; será un gusto asistirlos con la información que requieran.</div>' +
+      '<div class="doc-actions"><a class="doc-action primary" href="' + NOV_2026_PDFS.carta + '" target="_blank" rel="noopener">Abrir carta PDF</a></div>' +
+      '<div class="letter-signature">Atentamente,<br><strong>Administración Lago de Manzanares</strong><br>lagodemanzanares.adm@gmail.com · Cel. 11 7646 2020</div>' +
+    '</div>'
+  },
   {
     id:'gm26oct',
     title:'Carta de Gastos Adm. - Liquidación Octubre 2026',
@@ -1333,6 +1361,208 @@ var CC_AGO26 = {
   ]
 };
 
+var CC_NOV26 = {
+  periodo:'Noviembre 2026',
+  alDiaPDF:73,
+  conDeudaPDF:121,
+  lotes:[
+    {lote:"A-1",nombre:"Garibaldi, Osvaldo",deuda:0},
+    {lote:"A-2",nombre:"Aldanondo, Matias",deuda:0},
+    {lote:"A-10",nombre:"Palpacelli, Carlos Ariel",deuda:0},
+    {lote:"A-11",nombre:"Palpacelli, Carlos Ariel",deuda:0},
+    {lote:"A-12",nombre:"Palpacelli, Carlos Ariel",deuda:0},
+    {lote:"A-15",nombre:"Caputo, Nicolas Martin",deuda:2821917},
+    {lote:"A-16",nombre:"Caputo, Jose Luis",deuda:2821917},
+    {lote:"A-17",nombre:"Caputo, Jorge Antonio Nicolas",deuda:2821917},
+    {lote:"A-25",nombre:"Rossi, Marclo y Erut M. de los Angeles",deuda:0},
+    {lote:"A-26",nombre:"Rojas, Eva Celina y Luis Pastore",deuda:0},
+    {lote:"A-29",nombre:"Izbisky, Mario Arian",deuda:2821917},
+    {lote:"A-32",nombre:"Gagliardo, Renato Lorenzo",deuda:2821917},
+    {lote:"A-33",nombre:"Gagliardo, Ruben Diego",deuda:2821917},
+    {lote:"A-36",nombre:"Woinilowicz, Jorge Eduardo",deuda:2821917},
+    {lote:"B-1",nombre:"Quintana, Juan Manuel",deuda:337459},
+    {lote:"B-2",nombre:"Beloli, Hugo Claudio",deuda:1166425},
+    {lote:"B-3",nombre:"Colombo Nicolas",deuda:636480},
+    {lote:"B-7",nombre:"Palpacelli, Carlos Ariel",deuda:0},
+    {lote:"B-8",nombre:"Fredes, Alcides",deuda:0},
+    {lote:"B-9",nombre:"Palpacelli, Carlos Ariel",deuda:0},
+    {lote:"B-10",nombre:"Pascual, Gonzalo",deuda:0},
+    {lote:"B-11",nombre:"Pascual, Gonzalo",deuda:0},
+    {lote:"B-12",nombre:"Pascual, Gonzalo",deuda:0},
+    {lote:"B-13",nombre:"Cacios, Jorge Jose Eduardo",deuda:0},
+    {lote:"B-15",nombre:"Verardo, Maria Laura",deuda:2821917},
+    {lote:"B-19",nombre:"Bivort, Marcela",deuda:2821917},
+    {lote:"B-20",nombre:"Baldini, Camilo",deuda:2821917},
+    {lote:"C-4",nombre:"Bardas Jorgue Eduardo y Casterllarin Gladys",deuda:0},
+    {lote:"C-9",nombre:"Moyano, Walter Alejandro",deuda:2821917},
+    {lote:"C-15",nombre:"Jasminoy, Ignacio",deuda:0},
+    {lote:"C-20",nombre:"Saponare, Jaime",deuda:2821917},
+    {lote:"C-31",nombre:"Caputo, Monica Maria",deuda:2821917},
+    {lote:"C-32",nombre:"Caputo, Jorge Antonio Nicolas",deuda:2821917},
+    {lote:"C-33",nombre:"Caputo, Jose Luis",deuda:2821917},
+    {lote:"C-43",nombre:"Paz, Ignacio Mario",deuda:1997422},
+    {lote:"C-45",nombre:"Semorile, Alejandro Adolfo",deuda:2821917},
+    {lote:"C-46",nombre:"Semorile, Alejandro Adolfo",deuda:2821917},
+    {lote:"C-47",nombre:"Marquez, Graciela",deuda:0},
+    {lote:"C-48",nombre:"Garat, Juan Martin",deuda:2587945},
+    {lote:"C-49",nombre:"Garat, Gaston",deuda:2587945},
+    {lote:"D-2",nombre:"Palpacelli, Carlos Ariel",deuda:0},
+    {lote:"D-5",nombre:"Brave. Marcelo",deuda:1166425},
+    {lote:"D-6",nombre:"Brave. Marcelo",deuda:1166425},
+    {lote:"D-11",nombre:"Ginepro, Maria Sol y Sario, Rodrigo",deuda:2821917},
+    {lote:"D-20",nombre:"Walpen, Karina Rosana",deuda:0},
+    {lote:"E-1",nombre:"Lansa SA",deuda:2821917},
+    {lote:"E-2",nombre:"Sartori, Maria Adela",deuda:312000},
+    {lote:"E-3",nombre:"Lastra, Patricio",deuda:0},
+    {lote:"E-4",nombre:"Lastra, Patricio",deuda:0},
+    {lote:"E-5",nombre:"Sartori, Maria Clemencia",deuda:549619},
+    {lote:"E-6",nombre:"Sartori, Maria Clemencia",deuda:549619},
+    {lote:"E-14",nombre:"Caputo, Monica Maria",deuda:2821917},
+    {lote:"E-15",nombre:"Vazquez, Roberto Gustavo",deuda:2821917},
+    {lote:"E-16",nombre:"Lazaro Clauser, Alicia Ema",deuda:2821917},
+    {lote:"E-17",nombre:"Nogues, Martin Alejandro",deuda:0},
+    {lote:"E-18",nombre:"Gardey, Ricardo Horacio",deuda:0},
+    {lote:"E-19",nombre:"Giacchino, Diego",deuda:216320},
+    {lote:"F-2",nombre:"Brun Alejandro y Stabile Virginia",deuda:0},
+    {lote:"F-4",nombre:"Hughes, Felipe",deuda:2821917},
+    {lote:"F-5",nombre:"Elizalde, Hernan",deuda:2821917},
+    {lote:"F-6",nombre:"Garibaldi, Osvaldo",deuda:0},
+    {lote:"F-7",nombre:"Leonardi, Carlos",deuda:2821917},
+    {lote:"F-8",nombre:"Najo, Susana",deuda:0},
+    {lote:"F-9",nombre:"Najo, Susana",deuda:0},
+    {lote:"F-10",nombre:"Bitenski, Carlos Alterto",deuda:0},
+    {lote:"F-11",nombre:"Stabile, Mauro",deuda:516695},
+    {lote:"F-12",nombre:"Stabile, Mauro",deuda:516695},
+    {lote:"F-13",nombre:"Stabile, Mauro",deuda:516695},
+    {lote:"F-14",nombre:"Liberatore Diana y Rotaeche Luis",deuda:0},
+    {lote:"F-15",nombre:"Caputo, Nicolas Martin",deuda:2821917},
+    {lote:"F-16",nombre:"Caputo, Jorge Antonio Nicolas",deuda:2821917},
+    {lote:"F-19",nombre:"Greco, Hugo Daniel",deuda:0},
+    {lote:"F-21",nombre:"Rotaeche, Luis Maria",deuda:0},
+    {lote:"G-1",nombre:"Regis, Pablo / Jimenez, Giselle",deuda:973939},
+    {lote:"G-2",nombre:"Caputo, Nicolas Martin",deuda:2821917},
+    {lote:"G-3",nombre:"Caputo, Jose Luis",deuda:2821917},
+    {lote:"G-4",nombre:"Caputo, Jorge Antonio Nicolas",deuda:2821917},
+    {lote:"G-5",nombre:"Kirschenbaum, Hector y Veronica",deuda:2821917},
+    {lote:"G-6",nombre:"Kirschenbaum, Hector y Veronica",deuda:2821917},
+    {lote:"G-9",nombre:"Lopez, Fernando - Chamson, Axel",deuda:0},
+    {lote:"G-10",nombre:"Lopez, Fernando y Beliera Norma - Chamson, Axel",deuda:0},
+    {lote:"G-11",nombre:"Armiento de Chamson,",deuda:0},
+    {lote:"G-12",nombre:"Lago, Marcela",deuda:973939},
+    {lote:"G-13",nombre:"Gimenez Natale, M. Ines",deuda:0},
+    {lote:"G-14",nombre:"Ottonello Miguel A.",deuda:0},
+    {lote:"G-16",nombre:"Fragale, Guillermo",deuda:0},
+    {lote:"G-17",nombre:"Imas, Luis Alberto",deuda:1629957},
+    {lote:"H-1",nombre:"Facino, Ivana Carina",deuda:0},
+    {lote:"H-7",nombre:"Alvarez, Francisco",deuda:2821917},
+    {lote:"H-10",nombre:"Sabile, Diego Javier",deuda:0},
+    {lote:"H-12",nombre:"Paz, Ignacio Mario",deuda:879811},
+    {lote:"H-13",nombre:"Graziano, Gabriel",deuda:312000},
+    {lote:"H-17",nombre:"Colombo, Nicolas",deuda:636480},
+    {lote:"H-18",nombre:"Colombo, Nicolas",deuda:636480},
+    {lote:"I-1",nombre:"Iturburu, Juan y Sartori M. Clemencia",deuda:549619},
+    {lote:"I-2",nombre:"Iturburu, Juan y Sartori M. Clemencia",deuda:2821917},
+    {lote:"I-3",nombre:"Iturburu, Juan y Sartori M. Clemencia",deuda:2821917},
+    {lote:"I-4",nombre:"Iturburu, Juan y Sartori M. Clemencia",deuda:2821917},
+    {lote:"I-6",nombre:"Thibaud, Maximo Pedro",deuda:2821917},
+    {lote:"I-7",nombre:"Thibaud, Maximo Pedro",deuda:2821917},
+    {lote:"I-10",nombre:"Palla, Federico y Manzelli, Natacha",deuda:0},
+    {lote:"I-11",nombre:"Imas, Luis Alberto",deuda:1629957},
+    {lote:"I-12",nombre:"Tutina SA",deuda:0},
+    {lote:"I-13",nombre:"Isabella, Diego",deuda:0},
+    {lote:"I-15",nombre:"Valle, Oscar Raul y Marina",deuda:0},
+    {lote:"I-16",nombre:"Caputo, Jose Luis",deuda:2821917},
+    {lote:"I-17",nombre:"Caputo, Jose Luis",deuda:2821917},
+    {lote:"I-18",nombre:"Caputo, Jose Luis",deuda:2821917},
+    {lote:"J-1",nombre:"Iturburu, Juan y Sartori M. Clemencia",deuda:549619},
+    {lote:"J-2",nombre:"Iturburu, Juan y Sartori M. Clemencia",deuda:549619},
+    {lote:"J-4",nombre:"Novillo Almada, Facundo",deuda:0},
+    {lote:"J-5",nombre:"Tutina SA",deuda:0},
+    {lote:"J-6",nombre:"Isabella, Sebastian",deuda:0},
+    {lote:"J-7",nombre:"Cazenave, Bernardo y Fernandez Nogues, Maria G.",deuda:2821917},
+    {lote:"J-8",nombre:"Morales, Adriana Marcela",deuda:0},
+    {lote:"J-10",nombre:"Gioviazzo, Laura",deuda:2821917},
+    {lote:"J-11",nombre:"Palpacelli, Carlos Ariel",deuda:0},
+    {lote:"K-1",nombre:"Vaca, Mario Gustavo",deuda:2821917},
+    {lote:"K-2",nombre:"Acuña, Hector Javier",deuda:0},
+    {lote:"K-3",nombre:"Caputo, Jorge Antonio Nicolas",deuda:2821917},
+    {lote:"K-4",nombre:"Caputo, Jose Luis",deuda:2821917},
+    {lote:"K-6",nombre:"Salaberry de Escayola, Virginia",deuda:748966},
+    {lote:"K-7",nombre:"Salaberry de Escayola, Virginia",deuda:748966},
+    {lote:"K-8",nombre:"Wilson, Ines del Campo",deuda:2821917},
+    {lote:"L-1",nombre:"Brun M. Josefina y Brun Tomas",deuda:0},
+    {lote:"L-8",nombre:"Brave. Marcelo",deuda:1166425},
+    {lote:"L-9",nombre:"Brave. Marcelo",deuda:1166425},
+    {lote:"L-12",nombre:"Palpacelli, Carlos Ariel",deuda:0},
+    {lote:"L-14",nombre:"Sabile, Diego Javier",deuda:0},
+    {lote:"M-1",nombre:"Lopez, Fernando y Beleira, Norma Beatriz",deuda:0},
+    {lote:"M-2",nombre:"Palla Federico y Manzelli Natacha",deuda:0},
+    {lote:"M-4",nombre:"Letang, Gabriel Dario",deuda:0},
+    {lote:"M-5",nombre:"Woinilowicz, Jorge Eduardo",deuda:1410958},
+    {lote:"M-6",nombre:"Garcia, Carlos Alberto",deuda:0},
+    {lote:"M-12",nombre:"Caputo, Jose Luis",deuda:1410958},
+    {lote:"M-13",nombre:"Vazquez, Roberto Gustavo",deuda:1410958},
+    {lote:"M-14",nombre:"Caputo, Nicolas Martin",deuda:1410958},
+    {lote:"M-15",nombre:"Palpacelli, Carlos Ariel",deuda:0},
+    {lote:"M-16",nombre:"Palpacelli, Carlos Ariel",deuda:0},
+    {lote:"M-17",nombre:"Palpacelli, Carlos Ariel",deuda:0},
+    {lote:"N-6",nombre:"Coffey, Santiago Eduardo",deuda:2821917},
+    {lote:"N-8",nombre:"Fidel, Sara",deuda:0},
+    {lote:"N-9",nombre:"Chamson, Axel",deuda:0},
+    {lote:"N-11",nombre:"Jasminoy, Ignacio",deuda:0},
+    {lote:"N-12",nombre:"Jasminoy, Hector Iseo",deuda:0},
+    {lote:"N-14",nombre:"Graziano, Gabriel",deuda:312000},
+    {lote:"N-15",nombre:"Villavicencio, Juan Martin",deuda:2821917},
+    {lote:"O-3",nombre:"Calderon Oña, Juan Carlos",deuda:312000},
+    {lote:"O-4",nombre:"Tello, German",deuda:486970},
+    {lote:"O-5",nombre:"Goldschtein, Javier",deuda:1151668},
+    {lote:"O-6",nombre:"Diaz, Paula Mariana",deuda:2821917},
+    {lote:"O-7",nombre:"Weiss, Vernon Roy",deuda:0},
+    {lote:"O-8",nombre:"Bunge, Diego",deuda:2821917},
+    {lote:"Q-2",nombre:"Segovia, Diego",deuda:636480},
+    {lote:"Q-4",nombre:"Casaux Alsina, Santiago",deuda:0},
+    {lote:"Q-6",nombre:"Caputo, Jorge Antonio Nicolas",deuda:2821917},
+    {lote:"Q-57",nombre:"Garibaldi, Osvaldo",deuda:0},
+    {lote:"Y-9",nombre:"Garat de Langhe, Maximo",deuda:0},
+    {lote:"Y-11",nombre:"Candiotti, Florencia",deuda:0},
+    {lote:"Y-22",nombre:"Vilariño, Maria",deuda:0},
+    {lote:"Y-24",nombre:"Caputo, Nicolas Martin",deuda:1410958},
+    {lote:"Y-25",nombre:"Caputo, Monica Maria",deuda:1410958},
+    {lote:"Y-26",nombre:"Vazquez, Roberto Gustavo",deuda:1410958},
+    {lote:"Y-27",nombre:"Malvicchini, Enrique Francisco",deuda:0},
+    {lote:"Y-28",nombre:"Acevedo de Lucchia Puig, Florencia",deuda:1410958},
+    {lote:"Y-29",nombre:"Bunge, Diego",deuda:1410958},
+    {lote:"Y-30",nombre:"Woinilowicz, Jorge Eduardo",deuda:1410958},
+    {lote:"Y-32",nombre:"Blanco, Jorge Osvaldo",deuda:0},
+    {lote:"Y-36",nombre:"Alvarez, Francisco",deuda:2821917},
+    {lote:"Y-37",nombre:"Pujol, Flavio Luis",deuda:2821917},
+    {lote:"Y-38",nombre:"Puletti, Alberto",deuda:0},
+    {lote:"Y-39",nombre:"Aguilera, Omar Ariel",deuda:636480},
+    {lote:"Z-24",nombre:"Noseda, Claudia Maria Josefina",deuda:1410958},
+    {lote:"Z-28",nombre:"Caputo, Nicolas Martin",deuda:1410958},
+    {lote:"Z-29",nombre:"Caputo, Nicolas Martin",deuda:1410958},
+    {lote:"Z-30",nombre:"Caputo, Jorge Antonio Nicolas",deuda:1410958},
+    {lote:"Z-31",nombre:"Caputo, Nicolas Martin",deuda:1410958},
+    {lote:"Z-32",nombre:"Caputo, Jose Luis",deuda:1410958},
+    {lote:"Z-39",nombre:"Caputo, Jose Luis",deuda:1410958},
+    {lote:"AC-2",nombre:"Farias, Daniel Duilio y Messio Gladys",deuda:312000},
+    {lote:"AC-3",nombre:"Farias, Daniel Duilio y Messio Gladys",deuda:312000},
+    {lote:"AC-4",nombre:"Farias, Daniel Duilio y Messio Gladys",deuda:312000},
+    {lote:"AC-5",nombre:"Farias, Daniel Duilio y Messio Gladys",deuda:312000},
+    {lote:"AC-6",nombre:"Farias, Daniel Duilio y Messio Gladys",deuda:312000},
+    {lote:"AC-15",nombre:"Vazquez, Roberto Gustavo",deuda:1410958},
+    {lote:"AC-16",nombre:"Caputo, Jose Luis",deuda:1410958},
+    {lote:"AC-17",nombre:"Caputo, Monica Maria",deuda:1410958},
+    {lote:"AD-3",nombre:"Loybaco SA - Horacio lanusse",deuda:1410958},
+    {lote:"AD-4",nombre:"Saponare, Pablo",deuda:1410958},
+    {lote:"AD-5",nombre:"Flucks, Gladys Mariana",deuda:1410958},
+    {lote:"AD-6",nombre:"Caputo, Jorge Antonio Nicolas",deuda:1410958},
+    {lote:"AD-8",nombre:"Caputo, Jorge Antonio Nicolas",deuda:1410958},
+    {lote:"AD-9",nombre:"Caputo, Nicolas Martin",deuda:1410958},
+    {lote:"AE-3",nombre:"Najo, Susana",deuda:0}
+  ]
+};
+
 var CC_OCT26 = {
   periodo:'Octubre 2026',
   alDiaPDF:81,
@@ -1736,9 +1966,23 @@ var CC_SEP26 = {
   ]
 };
 
-var CC_CURRENT = CC_OCT26;
+var CC_CURRENT = CC_NOV26;
 
 var NOTICES = [
+  {
+    id:'cavance_nov26',
+    title:'Informe Mensual de Trabajos - Noviembre 2026',
+    date:'ZANARA - Desarrollo y Gerenciamiento de Construcción',
+    tag:'Informe de avance de obras',
+    pdfHref:NOV_2026_PDFS.zanara,
+    desc:'Obras en ejecución y obras previstas — Etapas Norte y Sur. Noviembre 2026.',
+    bodyHtml:'<div class="letter-content">' +
+      '<span class="notice-tag">Informe de avance de obras</span>' +
+      '<p>A continuación se presenta el informe mensual de trabajos en el Barrio Lago de Manzanares correspondiente al mes de <strong>Noviembre 2026</strong>, elaborado por <strong>ZANARA - Desarrollo y Gerenciamiento de Construcción</strong>.</p>' +
+      '<p>El informe cubre obras en ejecución y obras previstas en las Etapas Norte y Sur del barrio.</p>' +
+      '<div class="doc-actions"><a class="doc-action primary" href="' + NOV_2026_PDFS.zanara + '" target="_blank" rel="noopener">Ver informe completo PDF</a></div>' +
+    '</div>'
+  },
   {
     id:'plan_pagos_arba_oct26',
     title:'Plan de Pagos Excepcional ARBA - Octubre 2026',
@@ -2147,6 +2391,74 @@ var NOTICES = [
 ];
 
 var MESES = {
+  nov26:{id:"nov26",mes:"Noviembre",anio:"2026",vto:"15/12/2026",periodo:"1 al 30/11/2026",status:"ok",badge:"Cerrado",
+    saldoInicial:6110672.42,
+    docs:[
+      {label:"Liquidación Noviembre 2026 (PDF)",href:NOV_2026_PDFS.liquidacion,primary:true},
+      {label:"Estado de cuenta propietarios (PDF)",href:NOV_2026_PDFS.estado}
+    ],
+    egresos:{
+      sueldos:{label:"Sueldos y aportes al personal",items:[
+        ["Cano, Rodolfo","Fc. 001-0017",1387000],["Heflein, Gaston","Fc. 001-0012",1430500],["Jara, Julio E.","Fc. 001-0056",1430500],["Leiva, Miguel Angel","Fc. 001-0094",2145000],["Honorarios administracion","Fc. 001-0064",3500000]]},
+      monotributo:{label:"Aportes Monotributo",items:[
+        ["Cano, Rodolfo","Monotributo 11-26",56379.08],["Heflein, Gaston","Monotributo 11-26",75099.08],["Jara, Julio E.","Monotributo 11-26",49527.18],["Leiva, Miguel Angel","Monotributo 11-26",84612.93]]},
+      seguros:{label:"Seguros",items:[
+        ["Seguro Accidentes Personales 1/3","Poliza nro. 10524946",55860],["Seguro Responsabilidad Civil 9/11","Poliza nro. 271754",55584.40]]},
+      mantenimientos:{label:"Abonos por mantenimientos",items:[
+        ["Mantenimiento parques y jardines","Transferencia",20000000],["Soda Belen SRL","",0],["Mayra Baño Quimico","Transferencia",65000],["Celular administracion","Fc. 1340-29587246",9244],["Abono web virtual","Rbo. 2936-0139-4288",204339]]},
+      otros:{label:"Otros mantenimientos y reparaciones",items:[
+        ["Recoleccion de residuos","Fc. 001-0094",50000],["Copias y art. Librería","Rbo. 6786",10000],["Cajas navidad guardias","Rbo. 33020916",159989.96]]},
+      edenor:{label:"Impuestos y servicios",items:[
+        ["Ecoterra","Rbo.1900-000947",390000],["Cosefa","Fc. 015-00079122",13257.56],["Edenor AP1","Cta. 5176834871",39678.98],["Edenor AP2","Cta. 1879443257",70296.51],["Edenor AP3","Cta. 2858919000",219371.16],["Edenor CH","Cta. 1962427174",146704.96],["Edenor POR","Cta. 6146537920",1018672.37],["Edenor SS","Cta. 7056963671",48778.79]]}
+    },
+    ingresos:[
+      ["Fragale, Guillermo","G16",300000],
+      ["Giacchino, Diego","E19",300000],
+      ["Blanco, Jorge","Y32",150000],
+      ["Palpacelli, Carlos","A10 A11 A12 B07 B09 D02 J11 L12 M15 M16 M17",2850000],
+      ["Puletti, Alberto","Y38",300000],
+      ["Nogues, Martin","E17",300000],
+      ["Gardey, Ricardo","E18",300000],
+      ["Stabile, Diego","L14",300000],
+      ["Stabile, Mauro","F11 F12 F13",900000],
+      ["Rotaeche, Luis","F14",300000.14],
+      ["Rotaeche, Luis","F21",300000.21],
+      ["Pastore, Luis","A26",300000],
+      ["Fredes, Alcides","B08",300000],
+      ["Chamson, Axel","G09 G11 N09",900000],
+      ["Valle, Marina","I15",300000],
+      ["Morales, Adriana","J08",300000],
+      ["Manzelli, Natacha","I10 M02",600000],
+      ["Najo, Susana","F08 F09 F10 AE03",1200000],
+      ["Quintana, Juan Manuel","B01",300000],
+      ["Weiss, Vernon","O07",300000],
+      ["Lopez, Fernando","G10 M01",600000],
+      ["Iturburu, Juan Pedro","E05 E06 I01 J01 J02",1000000],
+      ["Lubnicki, Roberto","D20",300000],
+      ["Marquez, Andrea","C47",300000],
+      ["Ottonello, Miguel","G13 G14",600000],
+      ["Acuña, Hector","K02",300000],
+      ["Cacios, Jorge","B13",300000],
+      ["Stabile, Virginia","F02",500000],
+      ["Brun, Josefina","L01",500000],
+      ["Lastra, Victoria","E03 E04",600000],
+      ["Garibaldi, Osvaldo","A01 F06 Q57",650000],
+      ["Aldanondo, Matias","A02",300000],
+      ["Tello, German","O04",150000],
+      ["Aon, Jeanette","H01",300000],
+      ["Castellarin, Gladys","C04",300000],
+      ["Casaux Alsina, Santiago","Q04",300000],
+      ["Vilariño, Maria","Y22",150000],
+      ["Erut, M. de los Angeles","A25",662323.25],
+      ["Greco, Hugo","F19",300000],
+      ["Jasminoy, Ignacio","C15 N11 N12",900000],
+      ["Novillo Almada, Santiago","J04",300000],
+      ["Tutina SA","I12 I13 J05 J06",1200000],
+      ["Gassner, Nicole","H10",300000],
+      ["Fidel, Adriana","N08",300000],
+      ["Aporte/Prestamo Desarrollador","",4700000]
+    ]
+  },
   oct26:{id:"oct26",mes:"Octubre",anio:"2026",vto:"15/11/2026",periodo:"1 al 31/10/2026",status:"ok",badge:"Cerrado",
     saldoInicial:3883880.82,
     docs:[
@@ -2826,7 +3138,7 @@ var EXPENSE_MONTHS = [
 
 var lineChart;
 var expenseChart;
-var HOME_MONTH_KEYS = ['feb26', 'mar26', 'abr26', 'may26', 'jun26', 'jul26', 'ago26', 'sep26', 'oct26'];
+var HOME_MONTH_KEYS = ['feb26', 'mar26', 'abr26', 'may26', 'jun26', 'jul26', 'ago26', 'sep26', 'oct26', 'nov26'];
 var trendData = {
   labels:[],
   egresos:[],
@@ -3006,7 +3318,7 @@ function buildAprilExpenseBreakdown(){
 
 function renderHomeDashboard(){
   var months = buildTrendData();
-  var junio = getMonthSummary('oct26');
+  var junio = getMonthSummary('nov26');
   var totalEgresos = months.reduce(function(sum, item){ return sum + item.egresos; }, 0);
   var totalIngresos = months.reduce(function(sum, item){ return sum + item.ingresos; }, 0);
   var lotesAlDia = CC_CURRENT.lotes.filter(function(item){ return item.deuda === 0; }).length;
@@ -3043,7 +3355,7 @@ function renderHomeDashboard(){
 function renderLiquidationCards(){
   var root = document.getElementById('mgrid');
   if (!root) return;
-  var keys = ['oct26', 'sep26', 'ago26', 'jul26', 'jun26', 'may26', 'abr26', 'mar26', 'feb26', 'ene26', 'dic25'];
+  var keys = ['nov26', 'oct26', 'sep26', 'ago26', 'jul26', 'jun26', 'may26', 'abr26', 'mar26', 'feb26', 'ene26', 'dic25'];
   root.innerHTML = keys.map(function(key){
     var d = MESES[key];
     var egr = ce(d);
@@ -3202,7 +3514,7 @@ function renderCurrentAccountMeta(){
   if (diaEl) diaEl.textContent = alDia;
   if (deudaEl) deudaEl.textContent = conDeuda;
   if (docsRoot) {
-    docsRoot.innerHTML = '<a class="doc-action primary" href="' + OCT_2026_PDFS.estado + '" target="_blank" rel="noopener">Estado de cuenta propietarios PDF</a>';
+    docsRoot.innerHTML = '<a class="doc-action primary" href="' + NOV_2026_PDFS.estado + '" target="_blank" rel="noopener">Estado de cuenta propietarios PDF</a>';
   }
 }
 
